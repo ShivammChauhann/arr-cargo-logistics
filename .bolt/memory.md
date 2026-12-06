@@ -27,10 +27,11 @@
 - Form submission via WhatsApp deep link rather than backend/email — no server needed.
 - Repeated Track Docket CTAs to maximize portal access from any scroll position.
 - Single-page scroll architecture per request; no separate routes.
-- Domain connection handled via Bolt publishing settings, not in code.
+- Deployment switched from Bolt publishing to GitHub Pages: `CNAME` file contains `arrcargoandlogistics.com` (copied into build output) and a GitHub Actions workflow builds and publishes on push to `main` (with manual trigger). Requires user to set Pages source to "GitHub Actions", configure DNS (A records to 185.199.108.153 etc. or CNAME to `<username>.github.io`), and add the custom domain in repo Pages settings.
 
 ## Open questions & assumptions
 
 - Client logos rendered as names (no logo image assets provided).
 - No backend for grievance tracking; site is informational only.
-- Domain arrcargoandlogistics.com not yet connected to the deployment.
+- GitHub Pages DNS/custom-domain setup not yet completed by user; HTTPS pending until domain is configured.
+- GitHub repo/username not yet known; DNS instructions given generically.
