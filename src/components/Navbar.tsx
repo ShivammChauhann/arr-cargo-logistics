@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Menu, Package, X, MessageCircle } from 'lucide-react';
-import { NAV_LINKS, whatsappUrl } from '@/lib/site';
+import { NAV_LINKS, TRACK_URL, whatsappUrl } from '@/lib/site';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -47,7 +47,9 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="#track"
+            href={TRACK_URL}
+            target="_blank"
+            rel="noreferrer"
             className="flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm font-semibold text-white transition-all hover:border-white hover:bg-white/10"
           >
             <Package className="h-4 w-4" />
@@ -88,7 +90,9 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="#track"
+            href={TRACK_URL}
+            target="_blank"
+            rel="noreferrer"
             onClick={() => setOpen(false)}
             className="mt-2 flex items-center gap-2 rounded-full border border-white/25 px-5 py-2.5 text-sm font-semibold text-white"
           >

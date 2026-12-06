@@ -54,7 +54,6 @@ export default function Hero() {
               <ArrowRight className="h-4 w-4" />
             </a>
             <a
-              id="track"
               href="https://arr.erp.logibrisk.com/bookingtracking"
               target="_blank"
               rel="noreferrer"
