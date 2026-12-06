@@ -28,11 +28,11 @@
 - Repeated Track Docket CTAs to maximize portal access from any scroll position.
 - Single-page scroll architecture per request; no separate routes.
 - Deployment on GitHub Pages: `CNAME` file contains `arrcargoandlogistics.com` (copied into build output); GitHub Actions workflow builds and publishes on push to `main` (with manual trigger). Pages source set to "GitHub Actions".
-- Live SSL issue diagnosed (ERR_CERT_COMMON_NAME_INVALID serving `*.github.io` cert): DNS A records for apex (185.199.108–111.153) + CNAME `www` → `shivamchauhann.github.io` provided; user must remove conflicting/parking/proxy records, wait for GitHub DNS check + cert issuance, then enable Enforce HTTPS. Not a code issue.
+- GitHub username confirmed as `ShivammChauhann` (case-insensitive in DNS, so lowercase `shivammchauhann.github.io` CNAME is valid).
+- SSL status: DNS confirmed correctly configured (apex A records 185.199.108–111.153 + `www` CNAME to the Pages host). Remaining issue is GitHub's DNS check / certificate provisioning, not DNS or code. Do not alter DNS or use "Proceed unsafe"; wait for cert issuance, then enable Enforce HTTPS. If pending >24h, check registrar for domain forwarding, stray `AAAA` records, or restrictive `CAA` records.
 
 ## Open questions & assumptions
 
 - Client logos rendered as names (no logo image assets provided).
 - No backend for grievance tracking; site is informational only.
-- Awaiting: GitHub domain verification, cert issuance, Enforce HTTPS; user must complete DNS changes at registrar (up to ~24h propagation).
-- GitHub username confirmed as `shivamchauhann` (from CNAME target in DNS instructions).
+- Awaiting: GitHub DNS check completion, cert issuance, Enforce HTTPS (up to ~24h propagation).
