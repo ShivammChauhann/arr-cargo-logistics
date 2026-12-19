@@ -1,0 +1,1 @@
+Add client logo files to this folder using PNG, JPG, JPEG, WEBP, or SVG format. The client marquee includes them automatically after the next build. Use descriptive filenames such as sony.webp or havells.png.
