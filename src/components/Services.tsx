@@ -28,7 +28,7 @@ const SERVICES = [
     title: 'Advance Technology',
     tag: 'Digital Operations',
     body: 'Email/SMS notifications, advanced route planning, agent assignment and financial reconciliation — integrated in one platform.',
-    points: ['Live tracking', 'Automated alerts', 'MIS reports'],
+    points: ['Live tracking', 'Automated alerts', 'MIS reports', 'API Integrated Software'],
   },
 ];
 

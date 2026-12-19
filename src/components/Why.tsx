@@ -15,7 +15,7 @@ import {
 
 const REASONS = [
   { icon: IndianRupee, title: 'Transparency in Pricing', body: 'Clear, honest rates with no hidden charges.' },
-  { icon: Gauge, title: 'Streamlined Operations', body: 'Processes tuned for speed across 32 offices.' },
+  { icon: Gauge, title: 'Streamlined Operations', body: 'Processes tuned for speed across 20 Main Offices.' },
   { icon: Boxes, title: 'Optimized Resource Allocation', body: 'The right vehicle, route and team for every load.' },
   { icon: Eye, title: 'End to End Visibility', body: 'From pickup advice to proof of delivery.' },
   { icon: Scale, title: 'Revalidation', body: 'Accurate billing by revalidating weight and volume.' },

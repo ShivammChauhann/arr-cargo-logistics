@@ -2,7 +2,7 @@ import { ArrowRight, Package, Truck, MapPin, Clock } from 'lucide-react';
 
 const STATS = [
   { icon: Clock, value: '13+', label: 'Years of Service' },
-  { icon: MapPin, value: '32', label: 'Offices' },
+  { icon: MapPin, value: '20', label: 'Main Offices' },
   { icon: Truck, value: '2', label: 'States Covered' },
   { icon: Package, value: '17+', label: 'Marquee Clients' },
 ];
@@ -42,7 +42,7 @@ export default function Hero() {
           >
             A totally supply chain solutions company. Premier cargo, supply chain and
             logistics management across Western Uttar Pradesh &amp; Uttarakhand —
-            with 32 offices working as one network.
+            with 20 main offices working as one network.
           </p>
 
           <div

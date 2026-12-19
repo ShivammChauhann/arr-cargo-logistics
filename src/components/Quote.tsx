@@ -106,7 +106,7 @@ export default function Quote() {
                 <div>
                   <p className="text-xs font-medium uppercase tracking-wider text-night-300">Presence</p>
                   <p className="font-semibold text-white">
-                    Western Uttar Pradesh &amp; Uttarakhand · 32 Offices
+                    Western Uttar Pradesh &amp; Uttarakhand · 20 Main Offices
                   </p>
                 </div>
               </li>

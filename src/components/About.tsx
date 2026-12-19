@@ -8,8 +8,8 @@ const PILLARS = [
   },
   {
     icon: Building2,
-    title: '32 offices, one network',
-    body: 'An interstate organization with 32 offices, so every pickup, linehaul and delivery is handled by people close to the customer.',
+    title: '20 Main Offices, One Network',
+    body: 'An inter-state organization with 20 main offices and over 100 delivery destinations across Western Uttar Pradesh and Uttarakhand, so every pickup, linehaul and delivery is handled by people close to the customer.',
   },
   {
     icon: Target,
@@ -72,10 +72,8 @@ export default function About() {
 
             <div className="mt-8 flex flex-wrap gap-2">
               {[
-                'Warehousing & Logistics',
-                'Pharmaceuticals',
-                'Trade & Services',
-                'Others',
+                'Cargo',
+                '3rd Party Warehousing & Logistics',
               ].map((sector) => (
                 <span
                   key={sector}
