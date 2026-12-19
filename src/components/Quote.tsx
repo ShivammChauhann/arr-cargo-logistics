@@ -70,7 +70,7 @@ export default function Quote() {
 
             <ul className="mt-10 space-y-5">
               <li className="flex items-center gap-4">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400">
                   <Phone className="h-5 w-5" />
                 </span>
                 <div>
@@ -86,7 +86,7 @@ export default function Quote() {
                 </div>
               </li>
               <li className="flex items-center gap-4">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400">
                   <Mail className="h-5 w-5" />
                 </span>
                 <div>
@@ -100,18 +100,18 @@ export default function Quote() {
                 </div>
               </li>
               <li className="flex items-center gap-4">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400">
                   <MapPin className="h-5 w-5" />
                 </span>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs font-medium uppercase tracking-wider text-night-300">Presence</p>
-                  <p className="font-semibold text-white">
+                  <p className="break-words font-semibold leading-relaxed text-white">
                     Western Uttar Pradesh &amp; Uttarakhand · 20 Main Offices
                   </p>
                 </div>
               </li>
               <li className="flex items-center gap-4">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-600/20 text-brand-400">
                   <Truck className="h-5 w-5" />
                 </span>
                 <div>

@@ -94,7 +94,7 @@ export default function Footer() {
           <p className="text-xs text-night-400">
             © 2025 ARR Cargo &amp; Logistics Pvt. Ltd. All rights reserved. · Document Copyright © 2025
           </p>
-          <p className="flex items-center gap-2 text-xs text-night-400">
+          <p className="flex items-center gap-2 whitespace-nowrap text-xs text-night-400">
             <Truck className="h-3.5 w-3.5 animate-truck text-brand-400" />
             Simplifying Your Business
           </p>

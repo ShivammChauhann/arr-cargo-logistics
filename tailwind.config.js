@@ -46,7 +46,7 @@ export default {
         },
         truck: {
           '0%, 100%': { transform: 'translateX(0)' },
-          '50%': { transform: 'translateX(12px)' },
+          '50%': { transform: 'translateX(4px)' },
         },
       },
       animation: {
